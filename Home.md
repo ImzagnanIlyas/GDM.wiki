@@ -1,7 +1,32 @@
+
 # Bienvenue au wiki de **MILAFI**
 ![MILAFI.png](https://i.postimg.cc/mgxw7C1x/MILAFI.png)
 
-## Objectifs de l'application
+ 1. <a href="#what"> Qu'est-ce que **MILAFI** ? </a>
+ 2. <a href="#purpose"> À quoi sert **MILAFI** ? </a>
+ 3. <a href="#problem"> Quel problème **MILAFI** résout-il ? </a>
+ 4. <a href="#goal"> Quel sont les objectifs de **MILAFI** ? </a>
+
+<a name="what" />
+
+## Qu'est-ce que **MILAFI** ?
+
+Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+
+<a name="purpose" />
+
+## À quoi sert **MILAFI** ?
+
+Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+<a name="problem" />
+
+## Quel problème **MILAFI** résout-il ?
+
+Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+
+<a name="goal" />
+
+## Quel sont les objectifs de **MILAFI** ?
 
 * Permettre aux professionnels de santé d'accéder au dossier médical d'un patient avec son accord préalable, et de documenter l'ensemble des informations médicales du patient depuis sa naissance.
 
