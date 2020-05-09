@@ -1,7 +1,7 @@
 
 # Bienvenue au wiki de **MILAFI** 
 
-<img src="https://i.postimg.cc/mgxw7C1x/MILAFI.png" height="300px" />
+![MILAFI.png](https://i.postimg.cc/mgxw7C1x/MILAFI.png)
 
  1. <a href="#what"> Qu'est-ce que **MILAFI** ? </a>
  2. <a href="#purpose"> À quoi sert **MILAFI** ? </a>
