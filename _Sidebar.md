@@ -1,10 +1,11 @@
 **[[Espace médecin]]**
 
-* [[Médecin - Accueil]]
-* [[Recherche]]
+* [[Accueil - Médecin]]
+* [[Rechercher un patient]]
 * [[Consultation médicale]]
 * [[Mes patients]]
 * [[Mes consultations]]
 * [[Dossier médical]]
 * [[Médicaments]]
-* [[Médecin - Profil]]
+* [[Profil - Médecin]]
+
