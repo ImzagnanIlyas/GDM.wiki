@@ -1,3 +1,5 @@
+## Contenu
+
 1. <a href="#what"> Qu'est-ce que **MILAFI** ? </a>
 2. <a href="#goal"> Quel sont les objectifs de **MILAFI** ? </a>
 
