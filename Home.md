@@ -1,5 +1,5 @@
 # Bienvenue au wiki de **MILAFI**
-![Logo](https://i.ibb.co/RpPKtr4/MILAFI.png)
+![MILAFI.png](https://i.postimg.cc/mgxw7C1x/MILAFI.png)
 
 ## Objectifs de l'application
 
