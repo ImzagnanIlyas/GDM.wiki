@@ -18,6 +18,6 @@
 
 <p align="center">
 <img src="https://i.postimg.cc/RCjfGgJs/9-TOk-EKNsh6.gif" width="600px" />
-<img src="https://i.postimg.cc/SN8GFJBG/Gl-Dpte-K60-C.gif" width="600px" />
+<img src="https://i.postimg.cc/zXFMTtxW/59f72u-M98-C.gif" width="600px" />
 </p>
 
