@@ -1,4 +1,6 @@
-**Un médecin doit être en mesure de:** 
+
+# Cette espace offre au médecin de :
+
 ### Consulter l’ensemble des informations médicales du patient
 > **Les antécédents** (médicaments, habitudes, chirurgicaux)
 > <br>**La biométrie** (Groupe sanguin, examens généraux) 
