@@ -25,6 +25,6 @@ Ce projet vise à concevoir une application sécurisée afin d'améliorer la qua
 
 <a name="dossier" />
 
-## Qu'est-ce que **Un dossier médical** ?
+## Qu'est-ce qu'un **dossier médical** ?
 
 Le dossier médical est un outil constitué de documents physiques ou informatisés qui retrace les épisodes de la maladie et du parcours de soin d’une personne. Son enjeu est considérable dans le suivi des soins, la coordination pluridisciplinaire, il est aujourd’hui considéré comme un outil capital d’exercice pour tout professionnel de santé.
