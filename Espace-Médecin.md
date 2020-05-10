@@ -1,4 +1,4 @@
-[![M-decin-logo.png](https://i.postimg.cc/C5dKPXfd/M-decin-logo.png)](https://postimg.cc/T5MGhk0X)
+![M-decin-logo.png](https://i.postimg.cc/C5dKPXfd/M-decin-logo.png)
 
 # Cette espace offre au médecin de :
 
