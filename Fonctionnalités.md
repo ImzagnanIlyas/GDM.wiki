@@ -1,31 +1,37 @@
 ## Contenu
 
-1. <a href="#medecin"> Espace médecin</a>
-2. <a href="#examinateur"> Espace examinateur</a>
-3. <a href="#pharmacie"> Espace pharmacie</a>
-4. <a href="#patient"> Espace patient</a>
+1. <a href="#medecin"> Espace Médecin</a>
+2. <a href="#examinateur"> Espace Examinateur</a>
+3. <a href="#pharmacie"> Espace Pharmacie</a>
+4. <a href="#patient"> Espace Patient</a>
 
 <a name="medecin" />
 
-## Espace médecin
+## Espace Médecin
 
-...
+**Un médecin doit être en mesure de: **
+* Gérer le dossier médical d’un patient avec l’accord préalable de ce dernier.
+* Accéder immédiatement aux informations médicales du patient lors d’une hospitalisation, d’une consultation ou en cas d’urgence.
+* Consulter l’ensemble des informations médicales du patient notamment ses antécédents médicaux, ses résultats d'examens, son historique de soins...
+* Suivre le patient facilement notamment lorsqu'il souffre d'une maladie chronique.
+* Prescrire des examens ou médicament, et d’éviter la redondance des prescriptions déjà demandé par d'autres médecins.
+
 
 <a name="examinateur" />
 
-## Espace examinateur
+## Espace Examinateur
 
 ...
 
 <a name="pharmacie" />
 
-## Espace pharmacie
+## Espace Pharmacie
 
 ...
 
 <a name="patient" />
 
-## Espace patient
+## Espace Patient
 
 ...
 
