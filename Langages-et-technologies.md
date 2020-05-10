@@ -29,7 +29,13 @@
 
 ## Langages de programmation 
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+ - **HTML5:** la dernière évolution des standards qui définissent HTML. Le terme HTML5 regroupe deux concepts différents, Il s'agit de la nouvelle version du langage HTML, avec de nouveaux éléments, attributs et comportements, mais aussi un ensemble plus large de technologies qui permettent des sites web plus variés et puissants, et des applications web.
+ 
+* **CSS:** un langage informatique complétant le HTML. Alors que le HTML structure la page Web, le CSS va la mettre en forme en y apportant du style.
+ 
+* **JSON:** JavaScript Object Notation est un format de données textuelles dérivé de la notation des objets du langage JavaScript. Il permet de représenter de l’information structurée comme le permet XML par exemple. 
+
+* **PHP:** un langage de programmation libre, principalement utilisé pour produire des pages Web dynamiques via un serveur HTTP, mais pouvant également fonctionner comme n'importe quel langage interprété de façon locale. PHP est un langage impératif orienté objet.
 
 <a name="Frameworks" />
 
