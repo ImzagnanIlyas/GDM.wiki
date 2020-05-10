@@ -31,6 +31,8 @@
 **L’application doit donner aux pharmaciens la possibilité de:**
 
 * Consulter la liste des ordonnances des patients
+* Confirmer les prescriptions médicamenteuses
+* Consulter l'historique des prescriptions confirmées par la pharmacie
 
 <a name="patient" />
 
