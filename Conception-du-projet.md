@@ -26,4 +26,4 @@ Le diagramme de classes est un schéma utilisé en génie logiciel pour présent
 
 Le diagramme entité-relation est une présentation graphique d'entités et les relations entres les entités, utilisé pour organiser les données de les bases de données.
 
-[![Diag-Use-Cases-Gestion-Prescription-1.jpg](https://i.postimg.cc/Dwp1HsYG/Diag-Use-Cases-Gestion-Prescription-1.jpg)](https://postimg.cc/JsJyBy87)
+[![ERD-GDM-Fianle-ERD-Finale-2.jpg](https://i.postimg.cc/mrTKXvJk/ERD-GDM-Fianle-ERD-Finale-2.jpg)](https://postimg.cc/jDk8CFsY)
