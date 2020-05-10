@@ -26,7 +26,11 @@
 
 ## Espace Examinateur
 
-Dans cet espace, un examinateur peut:
+**Dans cet espace, un examinateur peut:**
+
+* Consulter la liste des examens spécialisés que les patients doivent effectuer.
+* Ajouter les résultats obtenus après l'examen au dossier médical.
+* Consulter l'historique des analyses effectuées par l'examinateur.
 
 <a name="pharmacie" />
 
@@ -34,9 +38,9 @@ Dans cet espace, un examinateur peut:
 
 **L’application donne aux pharmaciens la possibilité de:**
 
-* Consulter la liste des ordonnances des patients
-* Confirmer les prescriptions médicamenteuses
-* Consulter l'historique des prescriptions confirmées par la pharmacie
+* Consulter la liste des ordonnances des patients.
+* Confirmer les prescriptions médicamenteuses.
+* Consulter l'historique des prescriptions confirmées par la pharmacie.
 
 <a name="patient" />
 
