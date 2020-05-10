@@ -25,6 +25,8 @@
 
 * **Git:** un logiciel de gestion de versions décentralisé, conçu pour gérer tout, des petits aux très grands projets avec rapidité et efficacité. C'est un logiciel libre créé par Linus Torvalds, auteur du noyau Linux, et distribué selon les termes de la licence publique générale GNU version 2. En 2016, il s'agit du logiciel de gestion de versions le plus populaire qui est utilisé par plus de douze millions de personnes.
 
+---
+
 <a name="Langages" />
 
 ## Langages de programmation 
@@ -34,7 +36,8 @@
  - **HTML5:** la dernière évolution des standards qui définissent HTML. Le terme HTML5 regroupe deux concepts différents, Il s'agit de la nouvelle version du langage HTML, avec de nouveaux éléments, attributs et comportements, mais aussi un ensemble plus large de technologies qui permettent des sites web plus variés et puissants, et des applications web.
  
 * **CSS:** un langage informatique complétant le HTML. Alors que le HTML structure la page Web, le CSS va la mettre en forme en y apportant du style.
- 
+
+---
 
 <a name="Frameworks" />
 
@@ -48,11 +51,19 @@
 
 * **Voyager:** un package d'administration Laravel qui comprend les opérations BREAD (CRUD), un gestionnaire de médias, un générateur de menus et bien plus encore.
 
+---
 
 <a name="Base de données" />
 
 ## Base de données
 
+* **SQL:** un langage informatique normalisé servant à exploiter des bases de données relationnelles. La partie langage de manipulation des données de SQL permet de rechercher, d'ajouter, de modifier ou de supprimer des données dans les bases de données relationnelles.
+
 * **JSON:** JavaScript Object Notation est un format de données textuelles dérivé de la notation des objets du langage JavaScript. Il permet de représenter de l’information structurée comme le permet XML par exemple. 
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+
+**Pour améliorer la flexibilité et les performances de notre base de données, nous avons opté pour la nouvelle technologie:**
+
+* **NoSQL:** une famille de systèmes de gestion de base de données qui s'écarte du paradigme classique des bases relationnelles. Développé à l'origine pour gérer du big data.
+
+> En effet, de nombreux champs dans les tables de notre base de données sont de type JSON. Dans ces champs, nous pouvons enregistrer de différents types de données ou d'objets, ce qui rend la base de données plus dynamique. Tout en assurant une grande performance et une facilité d'accès aux données.
