@@ -10,7 +10,7 @@
 
 Le diagramme de package permet de représenter la hiérarchie des paquetages du projet, leur organisation et leurs interdépendances. Parmi les acteurs, nous distinguons le patient, le médecin, le pharmacien, l'examinateur et l'administrateur qui est responsable de la gestion des profils des autres utilisateurs tout en gardant une vision globale du dynamisme du site.
 
-![ok](https://ibb.co/gMgdvvx)
+[url=https://ibb.co/gMgdvvx][img]https://i.ibb.co/ccTwbbj/Diag-Packages-1.jpg[/img][/url]
 
 <a name="class" />
 
