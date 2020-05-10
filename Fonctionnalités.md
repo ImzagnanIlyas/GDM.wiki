@@ -5,9 +5,9 @@
 3. <a href="#pharmacie"> Espace Pharmacie</a>
 4. <a href="#patient"> Espace Patient</a>
 
-**Le site web contient 4 espaces, chaque espace a des fonctionnalités différentes selon le type de l'utilisateur**
-
 ***
+
+**Le site web contient 4 espaces, chaque espace a des fonctionnalités différentes selon le type de l'utilisateur**
 
 <a name="medecin" />
 
