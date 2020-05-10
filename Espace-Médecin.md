@@ -1,6 +1,6 @@
 ![M-decin-logo.png](https://i.postimg.cc/C5dKPXfd/M-decin-logo.png)
 
-# Cette espace offre au médecin de :
+# Cet espace offre au médecin la possibilité de :
 
 ### Consulter l’ensemble des informations médicales du patient
 > **Les antécédents** (médicaments, habitudes, chirurgicaux)
@@ -14,7 +14,7 @@
 
 ---
  
-### Ajouter et gérer  une consultation médicale pour un patient
+### Gérer une consultation médicale pour un patient
 
 [![image.png](https://i.postimg.cc/B60Fnvff/image.png)](https://postimg.cc/Lqx5y2sx)
 
