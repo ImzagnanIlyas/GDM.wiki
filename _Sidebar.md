@@ -7,11 +7,6 @@
 **Spécificité du projet**
 + [[Langages et technologies]]
 + [[Sécurité]]
-+  **[[Fonctionnalités]]**
-	+ [[Espace Patient]]
-	+ [[Espace Médecin]]
-	+ [[Espace Pharmacie]]
-	+ [[Espace Examinateur]]
-
++ [[Fonctionnalités]]
 **[[Conclusion]]**
 
