@@ -46,5 +46,7 @@
 
 ## Espace Patient
 
-...
+* Consulter l’ensemble des informations médicales notamment la biométrie,les antécédents médicaux et les traitements.
+* Consulter la liste des examens complémentaire et les ordonnances.
+* Consulter l’historique et le compte-rendu des visites médicales.
 
