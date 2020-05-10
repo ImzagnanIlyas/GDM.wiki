@@ -16,10 +16,14 @@ Le diagramme de package permet de représenter la hiérarchie des paquetages du 
 
 ## Diagramme de Classes
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+Le diagramme de classes est un schéma utilisé en génie logiciel pour présenter les classes et les interfaces des systèmes ainsi que les différentes relations entre celles-ci. Ce diagramme fait partie de la partie statique d'UML car il fait abstraction des aspects temporels et dynamiques.
+
+[![Class-Pack-Diagramme-de-classes-0.jpg](https://i.postimg.cc/PrPXKwZ9/Class-Pack-Diagramme-de-classes-0.jpg)](https://postimg.cc/crGGL6FB)
 
 <a name="erd" />
 
 ## Diagramme entité-relation
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+Le diagramme entité-relation est une présentation graphique d'entités et les relations entres les entités, utilisé pour organiser les données de les bases de données.
+
+[![Diag-Use-Cases-Gestion-Prescription-1.jpg](https://i.postimg.cc/Dwp1HsYG/Diag-Use-Cases-Gestion-Prescription-1.jpg)](https://postimg.cc/JsJyBy87)
