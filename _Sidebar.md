@@ -6,6 +6,10 @@
 + [[Langages et technologies]]
 + [[Sécurité]]
 + [[Fonctionnalités]]
+	+ [[Espace Médecin]]
+	+ [[Espace Pharmacie]]
+	+ [[Espace Examinateur]]
+	+ [[Espace Patient]]
 
 **[[Conclusion]]**
 
