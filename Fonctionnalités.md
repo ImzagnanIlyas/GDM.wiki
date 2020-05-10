@@ -28,7 +28,9 @@
 
 ## Espace Pharmacie
 
-...
+**L’application doit donner aux pharmaciens la possibilité de:**
+
+* Consulter la liste des ordonnances des patients
 
 <a name="patient" />
 
