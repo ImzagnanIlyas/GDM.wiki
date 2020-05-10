@@ -19,11 +19,11 @@
 
 * **Le serveur HTTP Apache:** un logiciel de serveur Web multiplateforme gratuit et open source, publié sous les termes de la licence Apache 2.0. Apache est développé et maintenu par une communauté ouverte de développeurs sous les auspices de l'Apache Software Foundation. La grande majorité des instances d'Apache HTTP Server s'exécutent sur une distribution Linux, mais les versions actuelles s'exécutent également sur Microsoft Windows et une grande variété de systèmes de type UNIX.
 
-* **MariaDB:** est un système de gestion de base de données relationnelle (SGBDR) open source qui constitue une solution de remplacement compatible avec la technologie très répandue des bases de données MySQL. Ce système a été créé sous la forme d'un dérivé logiciel (fork) de MySQL par les développeurs ayant joué un rôle essentiel dans la création de la base d'origine ; ils ont conçu MariaDB en 2009 en réaction à l'acquisition de MySQL par Oracle Corp.
+* **MariaDB:** un système de gestion de base de données relationnelle (SGBDR) open source qui constitue une solution de remplacement compatible avec la technologie très répandue des bases de données MySQL. Ce système a été créé sous la forme d'un dérivé logiciel (fork) de MySQL par les développeurs ayant joué un rôle essentiel dans la création de la base d'origine ; ils ont conçu MariaDB en 2009 en réaction à l'acquisition de MySQL par Oracle Corp.
 
 * **Cmder:** un émulateur de console, c'est un progiciel créé par pure frustration face à l'absence d'émulateur de console utilisable sous Windows. Le principal avantage de Cmder est la portabilité. Il est conçu pour être totalement autonome sans dépendances externes, ce qui le rend idéal pour les clés USB ou le stockage en nuage. Nous pouvons donc emporter notre console, nos alias et nos binaires (comme wget, CURL et Git) partout avec nous.
 
-* **Git:** un un logiciel de gestion de versions décentralisé, conçu pour gérer tout, des petits aux très grands projets avec rapidité et efficacité. C'est un logiciel libre créé par Linus Torvalds, auteur du noyau Linux, et distribué selon les termes de la licence publique générale GNU version 2. En 2016, il s'agit du logiciel de gestion de versions le plus populaire qui est utilisé par plus de douze millions de personnes.
+* **Git:** un logiciel de gestion de versions décentralisé, conçu pour gérer tout, des petits aux très grands projets avec rapidité et efficacité. C'est un logiciel libre créé par Linus Torvalds, auteur du noyau Linux, et distribué selon les termes de la licence publique générale GNU version 2. En 2016, il s'agit du logiciel de gestion de versions le plus populaire qui est utilisé par plus de douze millions de personnes.
 
 
 ## Langages 
