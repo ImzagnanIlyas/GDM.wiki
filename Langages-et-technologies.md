@@ -1,7 +1,7 @@
 ## Contenu
 
 1. <a href="#Logiciels"> Logiciels </a>
-2. <a href="#Langages"> Langages </a>
+2. <a href="#Langages"> Langages de programmation </a>
 3. <a href="#Frameworks"> Frameworks </a>
 4. <a href="#Base de données"> Base de données </a>
 
@@ -25,13 +25,12 @@
 
 * **Git:** un logiciel de gestion de versions décentralisé, conçu pour gérer tout, des petits aux très grands projets avec rapidité et efficacité. C'est un logiciel libre créé par Linus Torvalds, auteur du noyau Linux, et distribué selon les termes de la licence publique générale GNU version 2. En 2016, il s'agit du logiciel de gestion de versions le plus populaire qui est utilisé par plus de douze millions de personnes.
 
-
-## Langages 
+<a name="Langages" />
+## Langages de programmation 
 
 Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
 
 <a name="Frameworks" />
-
 ## Frameworks
 
 Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
