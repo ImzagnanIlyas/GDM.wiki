@@ -9,7 +9,8 @@
 
 ## Espace Médecin
 
-**Un médecin doit être en mesure de: **
+**Un médecin doit être en mesure de:**
+
 * Gérer le dossier médical d’un patient avec l’accord préalable de ce dernier.
 * Accéder immédiatement aux informations médicales du patient lors d’une hospitalisation, d’une consultation ou en cas d’urgence.
 * Consulter l’ensemble des informations médicales du patient notamment ses antécédents médicaux, ses résultats d'examens, son historique de soins...
