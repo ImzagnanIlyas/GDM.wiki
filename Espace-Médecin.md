@@ -3,12 +3,12 @@
 # Cet espace offre au médecin la possibilité de :
 
 ### Consulter l’ensemble des informations médicales du patient
-> **Les antécédents** (médicaments, habitudes, chirurgicaux)
+> **Les antécédents** (médicaments, habitudes, chirurgicaux et gynéco si le patient est une femme)
 > <br>**La biométrie** (Groupe sanguin, examens généraux) 
-> <br>**L'historique des consultations médicales** avec la possibilité d’accéder les détails.
+> <br>**L'historique des consultations médicales** et ses détails.
 > <br>**L'historique des ordonnances**
-> <br>**L'historique des examens para-clinique** avec la possibilité les résultats.
-> <br>**Les problèmes** comme les allergies et les traitement chronique.
+> <br>**L'historique des examens para-clinique** et leur résultats.
+> <br>**Les problèmes** comme les allergies et les traitements chroniques.
 
 [![image.png](https://i.postimg.cc/nLM7PWKN/image.png)](https://postimg.cc/8FQjFt0b)
 
