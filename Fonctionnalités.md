@@ -13,7 +13,7 @@
 
 ## Espace Médecin
 
-**Un médecin doit être en mesure de:**
+**Un médecin est en mesure de:**
 
 * Gérer le dossier médical d’un patient avec l’accord préalable de ce dernier.
 * Accéder immédiatement aux informations médicales du patient lors d’une hospitalisation, d’une consultation ou en cas d’urgence.
@@ -26,13 +26,13 @@
 
 ## Espace Examinateur
 
-Dans cet espace, un examinateur doit pouvoir:
+Dans cet espace, un examinateur peut:
 
 <a name="pharmacie" />
 
 ## Espace Pharmacie
 
-**L’application doit donner aux pharmaciens la possibilité de:**
+**L’application donne aux pharmaciens la possibilité de:**
 
 * Consulter la liste des ordonnances des patients
 * Confirmer les prescriptions médicamenteuses
