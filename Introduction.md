@@ -7,11 +7,12 @@
 
 ## Qu'est-ce que **MILAFI** ?
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+MILAFI est un dossier médical informatisé accessible en ligne à tous les patients et professionnels de santé marocains.
+Ce projet vise à concevoir une application sécurisée afin d'améliorer la qualité et l'efficacité des soins médicaux tout en préservant la confidentialité médicale du patient. 
 
 <a name="goal" />
 
-## Quel sont les objectifs de **MILAFI** ?
+## Quels sont les objectifs de **MILAFI** ?
 
 * Permettre aux professionnels de santé d'accéder au dossier médical d'un patient avec son accord préalable, et de documenter l'ensemble des informations médicales du patient depuis sa naissance.
 
