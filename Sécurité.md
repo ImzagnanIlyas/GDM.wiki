@@ -7,7 +7,7 @@
 
 ## Authentification
 
-**L'application dispose d'un système d'authentification multiple, c'est-à-dire que chaque utilisateur a sa propre page d'authentification.**
+**L'application dispose d'un système d'authentification multiple, c'est-à-dire que chaque utilisateur a une page d'authentification unique.**
 + Par exemple dans l'espace Médecin :
 <br>L'utilisateur doit saisir son INPE* et son mot de passe, ces données sont récupérables auprès du ministère. Ainsi, il peut cocher l'option «se souvenir de moi» pour éviter de s'authentifier à chaque fois.
 
