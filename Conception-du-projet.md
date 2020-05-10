@@ -18,7 +18,7 @@ Le diagramme de package permet de représenter la hiérarchie des paquetages du 
 
 Le diagramme de classes est un schéma utilisé en génie logiciel pour présenter les classes et les interfaces des systèmes ainsi que les différentes relations entre celles-ci. Ce diagramme fait partie de la partie statique d'UML car il fait abstraction des aspects temporels et dynamiques.
 
-[![Class-Pack-Diagramme-de-classes-0.jpg](https://i.postimg.cc/PrPXKwZ9/Class-Pack-Diagramme-de-classes-0.jpg)](https://postimg.cc/crGGL6FB)
+[![Class-Pack-Diagramme-de-classes-0.jpg](https://i.postimg.cc/PrPXKwZ9/Class-Pack-Diagramme-de-classes-0.jpg)](https://i.postimg.cc/PrPXKwZ9/Class-Pack-Diagramme-de-classes-0.jpg)
 
 <a name="erd" />
 
@@ -26,4 +26,4 @@ Le diagramme de classes est un schéma utilisé en génie logiciel pour présent
 
 Le diagramme entité-relation est une présentation graphique d'entités et les relations entres les entités, utilisé pour organiser les données de les bases de données.
 
-[![ERD-GDM-Fianle-ERD-Finale-2.jpg](https://i.postimg.cc/mrTKXvJk/ERD-GDM-Fianle-ERD-Finale-2.jpg)](https://postimg.cc/jDk8CFsY)
+[![ERD-GDM-Fianle-ERD-Finale-2.jpg](https://i.postimg.cc/mrTKXvJk/ERD-GDM-Fianle-ERD-Finale-2.jpg)](https://i.postimg.cc/mrTKXvJk/ERD-GDM-Fianle-ERD-Finale-2.jpg)
