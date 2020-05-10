@@ -2,7 +2,7 @@
 
 1. <a href="#what"> Qu'est-ce que **MILAFI** ? </a>
 2. <a href="#goal"> Quel sont les objectifs de **MILAFI** ? </a>
-3. <a href="#dossier"> Qu'est-ce que **Un dossier médical** ? </a>
+3. <a href="#dossier"> Qu'est-ce qu'**Un dossier médical** ? </a>
 
 <a name="what" />
 
