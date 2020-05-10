@@ -7,7 +7,7 @@
 
 ***
 
-### Le site web contient 4 espaces, chaque espace a des fonctionnalités différentes selon le type de l'utilisateur.**
+### Le site web contient 4 espaces, chaque espace a des fonctionnalités différentes selon le type de l'utilisateur.
 
 <a name="medecin" />
 
