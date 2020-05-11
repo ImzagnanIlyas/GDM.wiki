@@ -1,4 +1,4 @@
 <p align="center">
 MILAFI<br>
-Made with ❤ by IMZAGNAN & ELGUEZDI & ELMUIDEN in Morocco
+Made with ❤ by <b>IMZAGNAN</b> & <b>ELGUEZDI</b> & <b>ELMOUIDEN</b> in Morocco
 </p>
