@@ -1,6 +1,6 @@
 ![Examinateur-logo.png](https://i.postimg.cc/kXM8CqBZ/Examinateur-logo.png)
 
-# Cette espace offre à l'examinateur de :
+# Cet espace offre à l'examinateur la possibilité de :
 
 ### Consulter la liste des examens d'un patient, avec la possibilité de voir le bilan, et de voir/ajouter les résultats
 
