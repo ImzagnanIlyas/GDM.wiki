@@ -1,8 +1,8 @@
 ![Pharamcie-logo.png](https://i.postimg.cc/fR6rNGLG/Pharamcie-logo.png)
 
-# Cette espace offre au pharmacien de :
+# Cet espace offre au médecin la pharmacien de :
 
-### Consulter la liste des ordonnances d'un patient, avec la possibilité de confirmer les prescriptions médicamenteuses
+### Consulter la liste des ordonnances d'un patient, avec la possibilité de confirmer une ou plusieurs prescriptions médicamenteuses
 
 [![Ordonnances.png](https://i.postimg.cc/28SZB9cq/Screenshot-2020-05-04-Ordonnances.png)](https://postimg.cc/XXtJRL03)
 
