@@ -28,7 +28,7 @@
 
 **Dans cet espace, un examinateur peut:**
 
-* Consulter la liste des examens spécialisés que les patients doivent effectuer.
+* Consulter la liste des examens complémentaire que les patients doivent effectuer.
 * Ajouter les résultats obtenus après l'examen au dossier médical.
 * Consulter l'historique des analyses effectuées par l'examinateur.
 
