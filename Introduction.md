@@ -1,8 +1,15 @@
 ## Contenu
 
-1. <a href="#what"> Qu'est-ce que **MILAFI** ? </a>
-2. <a href="#goal"> Quel sont les objectifs de **MILAFI** ? </a>
-3. <a href="#dossier"> Qu'est-ce qu'**un dossier médical** ? </a>
+1. <a href="#goal"> Quel sont les objectifs de **MILAFI** ? </a>
+2. <a href="#dossier"> Qu'est-ce qu'**un dossier médical** ? </a>
+3. <a href="#what"> Qu'est-ce que **MILAFI** ? </a>
+
+
+<a name="dossier" />
+
+## Qu'est-ce qu'un **dossier médical** ?
+
+Le dossier médical est un outil constitué de documents physiques ou informatisés qui retrace les épisodes de la maladie et du parcours de soin d’une personne. Son enjeu est considérable dans le suivi des soins, la coordination pluridisciplinaire, il est aujourd’hui considéré comme un outil capital d’exercice pour tout professionnel de santé.
 
 <a name="what" />
 
@@ -21,9 +28,3 @@ MILAFI est un dossier médical informatisé accessible en ligne à tous les pati
 * Accélérer les capacités de toutes les parties prenantes à produire et partager des données de santé en toute sécurité, dans le but de coordonner les soins.
 
 * Donner la possibilité aux différents acteurs (médecin, pharmacie et examinateur) d’accéder à la mémoire intégrale et écrite du passage du patient dans les centres de santé.
-
-<a name="dossier" />
-
-## Qu'est-ce qu'un **dossier médical** ?
-
-Le dossier médical est un outil constitué de documents physiques ou informatisés qui retrace les épisodes de la maladie et du parcours de soin d’une personne. Son enjeu est considérable dans le suivi des soins, la coordination pluridisciplinaire, il est aujourd’hui considéré comme un outil capital d’exercice pour tout professionnel de santé.
