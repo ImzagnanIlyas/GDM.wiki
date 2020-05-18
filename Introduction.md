@@ -8,8 +8,7 @@
 
 ## Qu'est-ce que **MILAFI** ?
 
-MILAFI est un dossier médical informatisé accessible en ligne à tous les patients et professionnels de santé marocains.
-Ce projet vise à concevoir une application sécurisée afin d'améliorer la qualité et l'efficacité des soins médicaux tout en préservant la confidentialité médicale du patient. 
+MILAFI est un dossier médical informatisé accessible en ligne à tous les patients et professionnels et les établissements de santé marocains, ce système est leur offert par le ministère de la santé. Ce projet vise à concevoir une application sécurisée afin d'améliorer la qualité et l'efficacité des soins médicaux tout en préservant la confidentialité médicale du patient. 
 
 <a name="goal" />
 
