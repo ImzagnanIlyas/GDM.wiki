@@ -1,21 +1,20 @@
 ## Contenu
 
-1. <a href="#goal"> Quel sont les objectifs de **MILAFI** ? </a>
+1. <a href="#what"> Qu'est-ce que **MILAFI** ? </a>
 2. <a href="#dossier"> Qu'est-ce qu'**un dossier médical** ? </a>
-3. <a href="#what"> Qu'est-ce que **MILAFI** ? </a>
+3. <a href="#goal"> Quel sont les objectifs de **MILAFI** ? </a>
 
+<a name="what" />
+
+## Qu'est-ce que **MILAFI** ?
+
+MILAFI est un dossier médical informatisé accessible en ligne à tous les patients et professionnels et les établissements de santé marocains, ce système est leur offert par le ministère de la santé. Ce projet vise à concevoir une application sécurisée afin d'améliorer la qualité et l'efficacité des soins médicaux tout en préservant la confidentialité médicale du patient.
 
 <a name="dossier" />
 
 ## Qu'est-ce qu'un **dossier médical** ?
 
 Le dossier médical est un outil constitué de documents physiques ou informatisés qui retrace les épisodes de la maladie et du parcours de soin d’une personne. Son enjeu est considérable dans le suivi des soins, la coordination pluridisciplinaire, il est aujourd’hui considéré comme un outil capital d’exercice pour tout professionnel de santé.
-
-<a name="what" />
-
-## Qu'est-ce que **MILAFI** ?
-
-MILAFI est un dossier médical informatisé accessible en ligne à tous les patients et professionnels et les établissements de santé marocains, ce système est leur offert par le ministère de la santé. Ce projet vise à concevoir une application sécurisée afin d'améliorer la qualité et l'efficacité des soins médicaux tout en préservant la confidentialité médicale du patient. 
 
 <a name="goal" />
 
