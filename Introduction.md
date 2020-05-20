@@ -9,7 +9,7 @@
 
 ## Qu'est-ce qu'un **dossier médical** ?
 
-Le dossier médical est un outil constitué de documents qui retrace les épisodes de la maladie et du parcours de soin d’une personne. D'une coté technique le dossier médical informatisé englobe tous les journaux médicaux du patient, ses antécédents médicaux, ses opérations, ses examens, etc. Son enjeu est considérable dans le suivi des soins, la coordination pluridisciplinaire, il est aujourd’hui considéré comme un outil capital d’exercice pour tout professionnel de santé.
+Le dossier médical est un outil constitué de plusieurs documents qui retrace les épisodes de la maladie et du parcours de soin d’une personne. D'une coté technique le dossier médical informatisé englobe tous les journaux médicaux du patient, ses antécédents médicaux, ses opérations, ses examens, etc. Son enjeu est considérable dans le suivi des soins, la coordination pluridisciplinaire, il est aujourd’hui considéré comme un outil capital d’exercice pour tout professionnel de santé.
 
 <a name="P" />
 
