@@ -8,7 +8,7 @@
 ***
 
 ### Le site web contient 4 espaces, chaque espace a des fonctionnalités différentes selon le type de l'utilisateur.
-### Les principaux actions des 4 acteurs du dossier médical du patient sont:
+### Les principaux actions des 4 acteurs sont centralisé autour du dossier médical du patient:
 
 [![FDM-1.png](https://i.postimg.cc/J76HfnK9/FDM-1.png)](https://postimg.cc/QV7M5j2b)
 
