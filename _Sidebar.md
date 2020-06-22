@@ -5,11 +5,9 @@
 **Spécificité du projet**
 + [[Langages et technologies]]
 + [[Sécurité]]
-+ [[Fonctionnalités]]
-	+ [[Espace Médecin]]
-	+ [[Espace Pharmacie]]
-	+ [[Espace Examinateur]]
-	+ [[Espace Patient]]
++ Les spécificités du projet
+	+ [[Exigences fonctionnelles]]
+	+ [[Exigences non-fonctionnelles]]
 
 **[[Conclusion]]**
 
